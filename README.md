@@ -29,3 +29,15 @@ The [Structurizr DSL](workspace.dsl) defines the model. The `diagrams/` director
 | [Components](diagrams/03-components.svg) | Policy, detection, validation, audit and pseudonym management |
 | [Controlled disclosure](diagrams/04-controlled-disclosure.svg) | The checks that govern release |
 | [Reversible pseudonymization](diagrams/05-reversible-pseudonymization.svg) | Creation, restoration and closure of scoped operations |
+
+## Repository scope
+
+This repository publishes the architecture of Controlled PII Gateway Enterprise. The product implementation, source code, tests and internal acceptance documentation are not included.
+
+## License
+
+The architecture artifacts and documentation in this repository are licensed under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+Commercial use requires separate permission from the rights holder.
+
+See the LICENSE file for details.
