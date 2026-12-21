@@ -2,7 +2,7 @@
 
 Controlled PII Gateway Enterprise applies organization-defined disclosure rules to text and structured fields before an application shares them with an approved destination. It helps teams preserve information needed for a specific task while reducing unnecessary disclosure of personal data. For example, a support application can send a pseudonymized case description for AI-assisted summarization and separately request authorized restoration for internal follow-up.
 
-Development of the product is complete. All four team members unanimously accepted the documented product scope and operating conditions on 20 December 2026.
+Development of the product is complete. Development of the product was completed on 20 December 2026, following a collaborative human–AI engineering process involving architectural design, implementation, independent technical review and documented acceptance of the product scope and operating conditions.
 
 ## Architecture principles
 
